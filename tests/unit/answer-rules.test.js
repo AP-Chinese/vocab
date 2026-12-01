@@ -221,6 +221,8 @@ test("Clothing: the 色 rule and the teacher's other accepted answers count when
   assert.deepEqual(accepts("厚薄"), ["厚薄", "厚度"].sort());
   assert.deepEqual(accepts("长短"), ["长短", "长度"].sort());
   assert.deepEqual(accepts("运动服"), ["运动服", "运动衣"].sort());
+  assert.deepEqual(accepts("外套"), ["外套", "大衣"].sort());
+  assert.deepEqual(accepts("大衣"), ["大衣"]); // overcoat stays exact
 });
 
 test("Art: the teacher's other accepted answers count when typing", () => {

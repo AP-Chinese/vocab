@@ -119,6 +119,7 @@ ALSO_ACCEPTED = {
     ("clothing", "厚薄"): ["厚度"],
     ("clothing", "长短"): ["长度"],
     ("clothing", "运动服"): ["运动衣"],
+    ("clothing", "外套"): ["大衣"],
     ("friendship", "感情"): ["感受"],
     ("friendship", "争执"): ["争吵"],
     ("friendship", "急躁"): ["不耐烦"],
