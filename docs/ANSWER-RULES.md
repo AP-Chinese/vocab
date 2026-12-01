@@ -121,6 +121,7 @@ Rules: `se-suffix`
 | Word | English | Also accepted |
 |---|---|---|
 | 衬衫 | shirt | 衬衣 |
+| 外套 | coat | 大衣 |
 | 运动服 | sportswear; athletic clothing | 运动衣 |
 | 长短 | length | 长度 |
 | 厚薄 | thickness | 厚度 |

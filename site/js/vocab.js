@@ -1342,7 +1342,10 @@ export const TOPICS = [
       {
         "chinese": "外套",
         "pinyin": "wài tào",
-        "english": "coat"
+        "english": "coat",
+        "alsoAccepted": [
+          "大衣"
+        ]
       },
       {
         "chinese": "内衣",
